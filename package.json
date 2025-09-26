@@ -1,0 +1,10 @@
+{
+  "name": "agri_app",
+  "version": "1.0.0",
+  "scripts": {
+    "backend": "cd backend && npm install && node server.js",
+    "mobile": "cd mobile && npm install && npx expo start --tunnel",
+    "start": "npm run backend & npm run mobile"
+  },
+  "dependencies": {}
+}
